@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PG Room Booking</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="left-pane">
+      <h1>Book Your Stay</h1>
+      <h2>Fill in your details to reserve your room at Manish's PG.</h2>
+    </div>
+
+    <div class="right-pane">
+      <form id="bookingForm">
+        <h2>Personal Details</h2>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+          placeholder="1234567890 or +911234567890"
+          pattern="^(\+91\d{10}|\d{10})$" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <h2>Room Details</h2>
+        <label for="roomType">Room Type:</label>
+        <select id="roomType" name="roomType" required>
+          <option value="">-- Select Room Type --</option>
+          <option value="4 Sharing - 1800/day">4 Sharing - ₹1800/day</option>
+          <option value="3 Sharing - 2000/day">3 Sharing - ₹2000/day</option>
+          <option value="2 Sharing - 2200/day">2 Sharing - ₹2200/day</option>
+          <option value="1 Sharing - 2500/day">1 Sharing - ₹2500/day</option>
+        </select>
+
+        <h2>ID Proof</h2>
+        <label for="idProof">Aadhaar or PAN:</label>
+        <input type="text" id="idProof" name="idProof"
+          placeholder="Enter Aadhaar (12 digits) or PAN (ABCDE1234F)"
+          required>
+
+        <button type="submit" class="btn">Book Now</button>
+        <p id="error-msg" class="error"></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
